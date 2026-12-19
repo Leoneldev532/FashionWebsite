@@ -52,7 +52,9 @@ import { useGSAP } from "@gsap/react";
 import gsap from "gsap/all";
 import videototothe from "@/../public/videototote.gif"
 import  { ScrollTrigger } from "gsap/ScrollTrigger"
-import Carousel from "react-multi-carousel";
+import CarouselModule from "react-multi-carousel";
+// interop CommonJS (vinext/Vite) : le composant est parfois sous .default
+const Carousel: typeof CarouselModule = (CarouselModule as any).default ?? CarouselModule;
 import "react-multi-carousel/lib/styles.css";
 import { useState,useEffect } from "react";
 export default function Home() {
